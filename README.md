@@ -1,0 +1,41 @@
+# How I Design Code
+
+My notes, mental models, and code implementations while learning **Software Design Principles** in C#.
+
+> A follow-up to my **I Speak C#** journey — moving beyond language syntax into how to think about, structure, and design maintainable software.
+
+---
+
+## 🎯 Goal
+
+This repository is my personal study space for Software Design Principles. For each principle I study, I combine:
+- **Handwritten Notes:** Mental models, diagrams, and key takeaways in my own words.
+- **C# Code Examples:** Practical implementations (including *Before* & *After* comparisons) to see how each principle improves real code.
+
+---
+
+## 📁 Repository Structure
+
+```text
+how-i-design-code/
+├── Encapsulate_What_Varies/              # C# example: isolating parts of code that change
+├── FavorCompositionOverInheritance/      # C# Before & After examples: composition vs. inheritance
+├── HandWritting_Notes/                   # Handwritten PDF study notes per topic
+└── README.md
+```
+
+---
+
+## 📚 Topics Covered
+
+| # | Principle | Code | Notes |
+|---|-----------|------|-------|
+| 1 | **Encapsulate What Varies** | [`Encapsulate_What_Varies`](./Encapsulate_What_Varies) | [`1.Encapsulate What Varies.pdf`](./HandWritting_Notes/1.Encapsulate%20What%20Varies.pdf) |
+| 2 | **Favor Composition Over Inheritance** | [`FavorCompositionOverInheritance`](./FavorCompositionOverInheritance) | [`2.Favor_Composition_Over_Inheritance.pdf`](./HandWritting_Notes/2.Favor_Composition_Over_Inheritance.pdf) |
+
+---
+
+## 🛠️ Tech Stack
+
+- **Language:** C# / .NET
+- **Focus:** Software Design Principles, Object-Oriented Design & Clean Code

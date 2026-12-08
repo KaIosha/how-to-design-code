@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "FavorCompositionOverInhertance_After/1.0.0": {
+        "runtime": {
+          "FavorCompositionOverInhertance_After.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FavorCompositionOverInhertance_After/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

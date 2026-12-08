@@ -1,0 +1,15 @@
+E:\عصام عبد النبي\Design_Principles\Encapsulate_What_Varies\Encapsulate_What_Varies\bin\Debug\net10.0\Encapsulate_What_Varies.exe
+E:\عصام عبد النبي\Design_Principles\Encapsulate_What_Varies\Encapsulate_What_Varies\bin\Debug\net10.0\Encapsulate_What_Varies.deps.json
+E:\عصام عبد النبي\Design_Principles\Encapsulate_What_Varies\Encapsulate_What_Varies\bin\Debug\net10.0\Encapsulate_What_Varies.runtimeconfig.json
+E:\عصام عبد النبي\Design_Principles\Encapsulate_What_Varies\Encapsulate_What_Varies\bin\Debug\net10.0\Encapsulate_What_Varies.dll
+E:\عصام عبد النبي\Design_Principles\Encapsulate_What_Varies\Encapsulate_What_Varies\bin\Debug\net10.0\Encapsulate_What_Varies.pdb
+E:\عصام عبد النبي\Design_Principles\Encapsulate_What_Varies\Encapsulate_What_Varies\obj\Debug\net10.0\Encapsulate_What_Varies.GeneratedMSBuildEditorConfig.editorconfig
+E:\عصام عبد النبي\Design_Principles\Encapsulate_What_Varies\Encapsulate_What_Varies\obj\Debug\net10.0\Encapsulate_What_Varies.AssemblyInfoInputs.cache
+E:\عصام عبد النبي\Design_Principles\Encapsulate_What_Varies\Encapsulate_What_Varies\obj\Debug\net10.0\Encapsulate_What_Varies.AssemblyInfo.cs
+E:\عصام عبد النبي\Design_Principles\Encapsulate_What_Varies\Encapsulate_What_Varies\obj\Debug\net10.0\Encapsulate_What_Varies.csproj.CoreCompileInputs.cache
+E:\عصام عبد النبي\Design_Principles\Encapsulate_What_Varies\Encapsulate_What_Varies\obj\Debug\net10.0\Encapsulate_What_Varies.dll
+E:\عصام عبد النبي\Design_Principles\Encapsulate_What_Varies\Encapsulate_What_Varies\obj\Debug\net10.0\refint\Encapsulate_What_Varies.dll
+E:\عصام عبد النبي\Design_Principles\Encapsulate_What_Varies\Encapsulate_What_Varies\obj\Debug\net10.0\Encapsulate_What_Varies.pdb
+E:\عصام عبد النبي\Design_Principles\Encapsulate_What_Varies\Encapsulate_What_Varies\obj\Debug\net10.0\Encapsulate_What_Varies.genruntimeconfig.cache
+E:\عصام عبد النبي\Design_Principles\Encapsulate_What_Varies\Encapsulate_What_Varies\obj\Debug\net10.0\ref\Encapsulate_What_Varies.dll
+E:\عصام عبد النبي\Design_Principles\Encapsulate_What_Varies\Encapsulate_What_Varies\obj\Debug\net10.0\Encapsul.6AF9F06D.Up2Date

@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Comp_Over_inhertance/">
+    <Project Path="../FavorCompositionOverInheritance/FavorCompositionOverInheritance_Before.csproj" />
+    <Project Path="../FavorCompositionOverInheritance/FavorCompositionOverInhertance_After/FavorCompositionOverInhertance_After.csproj" />
+  </Folder>
+  <Project Path="Encapsulate_What_Varies/Encapsulate_What_Varies.csproj" />
+</Solution>

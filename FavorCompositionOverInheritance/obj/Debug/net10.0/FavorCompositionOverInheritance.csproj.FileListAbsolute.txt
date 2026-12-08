@@ -1,0 +1,15 @@
+E:\عصام عبد النبي\Design_Principles\FavorCompositionOverInheritance\bin\Debug\net10.0\FavorCompositionOverInheritance.exe
+E:\عصام عبد النبي\Design_Principles\FavorCompositionOverInheritance\bin\Debug\net10.0\FavorCompositionOverInheritance.deps.json
+E:\عصام عبد النبي\Design_Principles\FavorCompositionOverInheritance\bin\Debug\net10.0\FavorCompositionOverInheritance.runtimeconfig.json
+E:\عصام عبد النبي\Design_Principles\FavorCompositionOverInheritance\bin\Debug\net10.0\FavorCompositionOverInheritance.dll
+E:\عصام عبد النبي\Design_Principles\FavorCompositionOverInheritance\bin\Debug\net10.0\FavorCompositionOverInheritance.pdb
+E:\عصام عبد النبي\Design_Principles\FavorCompositionOverInheritance\obj\Debug\net10.0\FavorCompositionOverInheritance.GeneratedMSBuildEditorConfig.editorconfig
+E:\عصام عبد النبي\Design_Principles\FavorCompositionOverInheritance\obj\Debug\net10.0\FavorCompositionOverInheritance.AssemblyInfoInputs.cache
+E:\عصام عبد النبي\Design_Principles\FavorCompositionOverInheritance\obj\Debug\net10.0\FavorCompositionOverInheritance.AssemblyInfo.cs
+E:\عصام عبد النبي\Design_Principles\FavorCompositionOverInheritance\obj\Debug\net10.0\FavorCompositionOverInheritance.csproj.CoreCompileInputs.cache
+E:\عصام عبد النبي\Design_Principles\FavorCompositionOverInheritance\obj\Debug\net10.0\FavorCompositionOverInheritance.dll
+E:\عصام عبد النبي\Design_Principles\FavorCompositionOverInheritance\obj\Debug\net10.0\refint\FavorCompositionOverInheritance.dll
+E:\عصام عبد النبي\Design_Principles\FavorCompositionOverInheritance\obj\Debug\net10.0\FavorCompositionOverInheritance.pdb
+E:\عصام عبد النبي\Design_Principles\FavorCompositionOverInheritance\obj\Debug\net10.0\FavorCompositionOverInheritance.genruntimeconfig.cache
+E:\عصام عبد النبي\Design_Principles\FavorCompositionOverInheritance\obj\Debug\net10.0\ref\FavorCompositionOverInheritance.dll
+E:\عصام عبد النبي\Design_Principles\FavorCompositionOverInheritance\obj\Debug\net10.0\FavorCom.B6EA3302.Up2Date
