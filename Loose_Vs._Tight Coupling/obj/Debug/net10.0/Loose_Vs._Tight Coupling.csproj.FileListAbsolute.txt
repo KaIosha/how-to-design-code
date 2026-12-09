@@ -1,0 +1,16 @@
+E:\Essam_AbdElnaby\Design_Principles\Loose_Vs._Tight Coupling\bin\Debug\net10.0\Loose_Vs._Tight Coupling.exe
+E:\Essam_AbdElnaby\Design_Principles\Loose_Vs._Tight Coupling\bin\Debug\net10.0\Loose_Vs._Tight Coupling.deps.json
+E:\Essam_AbdElnaby\Design_Principles\Loose_Vs._Tight Coupling\bin\Debug\net10.0\Loose_Vs._Tight Coupling.runtimeconfig.json
+E:\Essam_AbdElnaby\Design_Principles\Loose_Vs._Tight Coupling\bin\Debug\net10.0\Loose_Vs._Tight Coupling.dll
+E:\Essam_AbdElnaby\Design_Principles\Loose_Vs._Tight Coupling\bin\Debug\net10.0\Loose_Vs._Tight Coupling.pdb
+E:\Essam_AbdElnaby\Design_Principles\Loose_Vs._Tight Coupling\obj\Debug\net10.0\Loose_Vs._Tight Coupling.GeneratedMSBuildEditorConfig.editorconfig
+E:\Essam_AbdElnaby\Design_Principles\Loose_Vs._Tight Coupling\obj\Debug\net10.0\Loose_Vs._Tight Coupling.AssemblyInfoInputs.cache
+E:\Essam_AbdElnaby\Design_Principles\Loose_Vs._Tight Coupling\obj\Debug\net10.0\Loose_Vs._Tight Coupling.AssemblyInfo.cs
+E:\Essam_AbdElnaby\Design_Principles\Loose_Vs._Tight Coupling\obj\Debug\net10.0\Loose_Vs._Tight Coupling.csproj.CoreCompileInputs.cache
+E:\Essam_AbdElnaby\Design_Principles\Loose_Vs._Tight Coupling\obj\Debug\net10.0\Loose_Vs._Tight Coupling.sourcelink.json
+E:\Essam_AbdElnaby\Design_Principles\Loose_Vs._Tight Coupling\obj\Debug\net10.0\Loose_Vs._Tight Coupling.dll
+E:\Essam_AbdElnaby\Design_Principles\Loose_Vs._Tight Coupling\obj\Debug\net10.0\refint\Loose_Vs._Tight Coupling.dll
+E:\Essam_AbdElnaby\Design_Principles\Loose_Vs._Tight Coupling\obj\Debug\net10.0\Loose_Vs._Tight Coupling.pdb
+E:\Essam_AbdElnaby\Design_Principles\Loose_Vs._Tight Coupling\obj\Debug\net10.0\Loose_Vs._Tight Coupling.genruntimeconfig.cache
+E:\Essam_AbdElnaby\Design_Principles\Loose_Vs._Tight Coupling\obj\Debug\net10.0\ref\Loose_Vs._Tight Coupling.dll
+E:\Essam_AbdElnaby\Design_Principles\Loose_Vs._Tight Coupling\obj\Debug\net10.0\Loose_Vs.41E076C0.Up2Date

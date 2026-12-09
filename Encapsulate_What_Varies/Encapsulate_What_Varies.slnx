@@ -3,5 +3,6 @@
     <Project Path="../FavorCompositionOverInheritance/FavorCompositionOverInheritance_Before.csproj" />
     <Project Path="../FavorCompositionOverInheritance/FavorCompositionOverInhertance_After/FavorCompositionOverInhertance_After.csproj" />
   </Folder>
+  <Project Path="../Loose_Vs._Tight Coupling/Loose_Vs._Tight Coupling.csproj" Id="36675fc5-a581-43f8-8bf0-4f104e947099" />
   <Project Path="Encapsulate_What_Varies/Encapsulate_What_Varies.csproj" />
 </Solution>

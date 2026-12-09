@@ -20,6 +20,7 @@ This repository is my personal study space for Software Design Principles. For e
 how-i-design-code/
 ├── Encapsulate_What_Varies/              # C# example: isolating parts of code that change
 ├── FavorCompositionOverInheritance/      # C# Before & After examples: composition vs. inheritance
+├── Loose_Vs._Tight Coupling/             # C# example: loose coupling vs. tight coupling
 ├── HandWritting_Notes/                   # Handwritten PDF study notes per topic
 └── README.md
 ```
@@ -32,6 +33,7 @@ how-i-design-code/
 |---|-----------|------|-------|
 | 1 | **Encapsulate What Varies** | [`Encapsulate_What_Varies`](./Encapsulate_What_Varies) | [`1.Encapsulate What Varies.pdf`](./HandWritting_Notes/1.Encapsulate%20What%20Varies.pdf) |
 | 2 | **Favor Composition Over Inheritance** | [`FavorCompositionOverInheritance`](./FavorCompositionOverInheritance) | [`2.Favor_Composition_Over_Inheritance.pdf`](./HandWritting_Notes/2.Favor_Composition_Over_Inheritance.pdf) |
+| 3 | **Loose vs. Tight Coupling** | [`Loose_Vs._Tight Coupling`](./Loose_Vs._Tight%20Coupling) | [`3.Loose Vs. Tight Coupling.pdf`](./HandWritting_Notes/3.Loose%20Vs.%20Tight%20Coupling.pdf) |
 
 ---
 

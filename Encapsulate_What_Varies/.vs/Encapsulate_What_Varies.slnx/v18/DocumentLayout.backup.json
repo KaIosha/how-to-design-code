@@ -1,12 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\\u0639\u0635\u0627\u0645 \u0639\u0628\u062F \u0627\u0644\u0646\u0628\u064A\\Design_Principles\\Encapsulate_What_Varies\\",
+  "WorkspaceRootPath": "E:\\Essam_AbdElnaby\\Design_Principles\\Encapsulate_What_Varies\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{493528B9-0EC5-44C4-9340-7F44DA7B0108}|..\\FavorCompositionOverInheritance\\FavorCompositionOverInhertance_After\\FavorCompositionOverInhertance_After.csproj|e:\\\u0639\u0635\u0627\u0645 \u0639\u0628\u062F \u0627\u0644\u0646\u0628\u064A\\design_principles\\favorcompositionoverinheritance\\favorcompositionoverinhertance_after\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1AF038A3-70A1-46D8-A283-A4ADBF35592F}|..\\FavorCompositionOverInheritance\\FavorCompositionOverInheritance.csproj|e:\\\u0639\u0635\u0627\u0645 \u0639\u0628\u062F \u0627\u0644\u0646\u0628\u064A\\design_principles\\favorcompositionoverinheritance\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{36675FC5-A581-43F8-8BF0-4F104E947099}|..\\Loose_Vs._Tight Coupling\\Loose_Vs._Tight Coupling.csproj|e:\\essam_abdelnaby\\design_principles\\loose_vs._tight coupling\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,26 +31,13 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "E:\\\u0639\u0635\u0627\u0645 \u0639\u0628\u062F \u0627\u0644\u0646\u0628\u064A\\Design_Principles\\FavorCompositionOverInheritance\\FavorCompositionOverInhertance_After\\Program.cs",
-              "RelativeDocumentMoniker": "..\\FavorCompositionOverInheritance\\FavorCompositionOverInhertance_After\\Program.cs",
-              "ToolTip": "E:\\\u0639\u0635\u0627\u0645 \u0639\u0628\u062F \u0627\u0644\u0646\u0628\u064A\\Design_Principles\\FavorCompositionOverInheritance\\FavorCompositionOverInhertance_After\\Program.cs",
-              "RelativeToolTip": "..\\FavorCompositionOverInheritance\\FavorCompositionOverInhertance_After\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAaAAAAAAAAAA==",
+              "DocumentMoniker": "E:\\Essam_AbdElnaby\\Design_Principles\\Loose_Vs._Tight Coupling\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Loose_Vs._Tight Coupling\\Program.cs",
+              "ToolTip": "E:\\Essam_AbdElnaby\\Design_Principles\\Loose_Vs._Tight Coupling\\Program.cs*",
+              "RelativeToolTip": "..\\Loose_Vs._Tight Coupling\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T12:11:23.885Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "E:\\\u0639\u0635\u0627\u0645 \u0639\u0628\u062F \u0627\u0644\u0646\u0628\u064A\\Design_Principles\\FavorCompositionOverInheritance\\Program.cs",
-              "RelativeDocumentMoniker": "..\\FavorCompositionOverInheritance\\Program.cs",
-              "ToolTip": "E:\\\u0639\u0635\u0627\u0645 \u0639\u0628\u062F \u0627\u0644\u0646\u0628\u064A\\Design_Principles\\FavorCompositionOverInheritance\\Program.cs",
-              "RelativeToolTip": "..\\FavorCompositionOverInheritance\\Program.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBoAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T11:29:00.034Z",
+              "WhenOpened": "2026-12-09T19:43:04.327Z",
               "EditorCaption": ""
             }
           ]

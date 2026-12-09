@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Loose_Vs._Tight Coupling/1.0.0": {
+        "runtime": {
+          "Loose_Vs._Tight Coupling.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Loose_Vs._Tight Coupling/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

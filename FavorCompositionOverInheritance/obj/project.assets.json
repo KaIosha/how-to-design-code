@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\عصام عبد النبي\\Design_Principles\\FavorCompositionOverInheritance\\FavorCompositionOverInheritance_Before.csproj",
+      "projectUniqueName": "E:\\Essam_AbdElnaby\\Design_Principles\\FavorCompositionOverInheritance\\FavorCompositionOverInheritance_Before.csproj",
       "projectName": "FavorCompositionOverInheritance_Before",
-      "projectPath": "E:\\عصام عبد النبي\\Design_Principles\\FavorCompositionOverInheritance\\FavorCompositionOverInheritance_Before.csproj",
+      "projectPath": "E:\\Essam_AbdElnaby\\Design_Principles\\FavorCompositionOverInheritance\\FavorCompositionOverInheritance_Before.csproj",
       "packagesPath": "E:\\caches\\nuget",
-      "outputPath": "E:\\عصام عبد النبي\\Design_Principles\\FavorCompositionOverInheritance\\obj\\",
+      "outputPath": "E:\\Essam_AbdElnaby\\Design_Principles\\FavorCompositionOverInheritance\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

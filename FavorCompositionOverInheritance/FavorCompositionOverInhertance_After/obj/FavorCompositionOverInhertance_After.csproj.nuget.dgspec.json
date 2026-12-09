@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "E:\\عصام عبد النبي\\Design_Principles\\FavorCompositionOverInheritance\\FavorCompositionOverInhertance_After\\FavorCompositionOverInhertance_After.csproj": {}
+    "E:\\Essam_AbdElnaby\\Design_Principles\\FavorCompositionOverInheritance\\FavorCompositionOverInhertance_After\\FavorCompositionOverInhertance_After.csproj": {}
   },
   "projects": {
-    "E:\\عصام عبد النبي\\Design_Principles\\FavorCompositionOverInheritance\\FavorCompositionOverInhertance_After\\FavorCompositionOverInhertance_After.csproj": {
+    "E:\\Essam_AbdElnaby\\Design_Principles\\FavorCompositionOverInheritance\\FavorCompositionOverInhertance_After\\FavorCompositionOverInhertance_After.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\عصام عبد النبي\\Design_Principles\\FavorCompositionOverInheritance\\FavorCompositionOverInhertance_After\\FavorCompositionOverInhertance_After.csproj",
+        "projectUniqueName": "E:\\Essam_AbdElnaby\\Design_Principles\\FavorCompositionOverInheritance\\FavorCompositionOverInhertance_After\\FavorCompositionOverInhertance_After.csproj",
         "projectName": "FavorCompositionOverInhertance_After",
-        "projectPath": "E:\\عصام عبد النبي\\Design_Principles\\FavorCompositionOverInheritance\\FavorCompositionOverInhertance_After\\FavorCompositionOverInhertance_After.csproj",
+        "projectPath": "E:\\Essam_AbdElnaby\\Design_Principles\\FavorCompositionOverInheritance\\FavorCompositionOverInhertance_After\\FavorCompositionOverInhertance_After.csproj",
         "packagesPath": "E:\\caches\\nuget",
-        "outputPath": "E:\\عصام عبد النبي\\Design_Principles\\FavorCompositionOverInheritance\\FavorCompositionOverInhertance_After\\obj\\",
+        "outputPath": "E:\\Essam_AbdElnaby\\Design_Principles\\FavorCompositionOverInheritance\\FavorCompositionOverInhertance_After\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
