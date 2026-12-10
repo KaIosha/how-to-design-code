@@ -1,5 +1,5 @@
 # How I Design Code
-
+ 
 My notes, mental models, and code implementations while learning **Software Design Principles** in C#.
 
 > A follow-up to my **I Speak C#** journey — moving beyond language syntax into how to think about, structure, and design maintainable software.
