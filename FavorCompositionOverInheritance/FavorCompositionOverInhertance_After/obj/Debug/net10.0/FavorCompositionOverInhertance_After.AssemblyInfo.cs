@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FavorCompositionOverInhertance_After")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c92798f1ff4f6c3bf26da7d4def8233997f83923")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cebc29752e95738e3af803205cc437a744d1e037")]
 [assembly: System.Reflection.AssemblyProductAttribute("FavorCompositionOverInhertance_After")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FavorCompositionOverInhertance_After")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

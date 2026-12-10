@@ -1,0 +1,16 @@
+E:\Essam_AbdElnaby\Design_Principles\Single_Responsibility_Principle\bin\Debug\net10.0\Single_Responsibility_Principle.exe
+E:\Essam_AbdElnaby\Design_Principles\Single_Responsibility_Principle\bin\Debug\net10.0\Single_Responsibility_Principle.deps.json
+E:\Essam_AbdElnaby\Design_Principles\Single_Responsibility_Principle\bin\Debug\net10.0\Single_Responsibility_Principle.runtimeconfig.json
+E:\Essam_AbdElnaby\Design_Principles\Single_Responsibility_Principle\bin\Debug\net10.0\Single_Responsibility_Principle.dll
+E:\Essam_AbdElnaby\Design_Principles\Single_Responsibility_Principle\bin\Debug\net10.0\Single_Responsibility_Principle.pdb
+E:\Essam_AbdElnaby\Design_Principles\Single_Responsibility_Principle\obj\Debug\net10.0\Single_Responsibility_Principle.GeneratedMSBuildEditorConfig.editorconfig
+E:\Essam_AbdElnaby\Design_Principles\Single_Responsibility_Principle\obj\Debug\net10.0\Single_Responsibility_Principle.AssemblyInfoInputs.cache
+E:\Essam_AbdElnaby\Design_Principles\Single_Responsibility_Principle\obj\Debug\net10.0\Single_Responsibility_Principle.AssemblyInfo.cs
+E:\Essam_AbdElnaby\Design_Principles\Single_Responsibility_Principle\obj\Debug\net10.0\Single_Responsibility_Principle.csproj.CoreCompileInputs.cache
+E:\Essam_AbdElnaby\Design_Principles\Single_Responsibility_Principle\obj\Debug\net10.0\Single_Responsibility_Principle.sourcelink.json
+E:\Essam_AbdElnaby\Design_Principles\Single_Responsibility_Principle\obj\Debug\net10.0\Single_Responsibility_Principle.dll
+E:\Essam_AbdElnaby\Design_Principles\Single_Responsibility_Principle\obj\Debug\net10.0\refint\Single_Responsibility_Principle.dll
+E:\Essam_AbdElnaby\Design_Principles\Single_Responsibility_Principle\obj\Debug\net10.0\Single_Responsibility_Principle.pdb
+E:\Essam_AbdElnaby\Design_Principles\Single_Responsibility_Principle\obj\Debug\net10.0\Single_Responsibility_Principle.genruntimeconfig.cache
+E:\Essam_AbdElnaby\Design_Principles\Single_Responsibility_Principle\obj\Debug\net10.0\ref\Single_Responsibility_Principle.dll
+E:\Essam_AbdElnaby\Design_Principles\Single_Responsibility_Principle\obj\Debug\net10.0\Single_R.4BEA05CB.Up2Date

@@ -3,7 +3,10 @@
   "WorkspaceRootPath": "E:\\Essam_AbdElnaby\\Design_Principles\\Encapsulate_What_Varies\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{36675FC5-A581-43F8-8BF0-4F104E947099}|..\\Loose_Vs._Tight Coupling\\Loose_Vs._Tight Coupling.csproj|e:\\essam_abdelnaby\\design_principles\\loose_vs._tight coupling\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0F27F5A1-3FB6-4AB4-8F09-0C87B732E89C}|..\\Single_Responsibility_Principle\\Single_Responsibility_Principle.csproj|e:\\essam_abdelnaby\\design_principles\\single_responsibility_principle\\after\\emailclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F27F5A1-3FB6-4AB4-8F09-0C87B732E89C}|..\\Single_Responsibility_Principle\\Single_Responsibility_Principle.csproj|e:\\essam_abdelnaby\\design_principles\\single_responsibility_principle\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,14 +33,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "E:\\Essam_AbdElnaby\\Design_Principles\\Loose_Vs._Tight Coupling\\Program.cs",
-              "RelativeDocumentMoniker": "..\\Loose_Vs._Tight Coupling\\Program.cs",
-              "ToolTip": "E:\\Essam_AbdElnaby\\Design_Principles\\Loose_Vs._Tight Coupling\\Program.cs",
-              "RelativeToolTip": "..\\Loose_Vs._Tight Coupling\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABbAAAAAAAAAA==",
+              "Title": "EmailClient.cs",
+              "DocumentMoniker": "E:\\Essam_AbdElnaby\\Design_Principles\\Single_Responsibility_Principle\\After\\EmailClient.cs",
+              "RelativeDocumentMoniker": "..\\Single_Responsibility_Principle\\After\\EmailClient.cs",
+              "ToolTip": "E:\\Essam_AbdElnaby\\Design_Principles\\Single_Responsibility_Principle\\After\\EmailClient.cs",
+              "RelativeToolTip": "..\\Single_Responsibility_Principle\\After\\EmailClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T19:43:04.327Z",
+              "WhenOpened": "2026-12-10T19:03:43.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Essam_AbdElnaby\\Design_Principles\\Single_Responsibility_Principle\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Single_Responsibility_Principle\\Program.cs",
+              "ToolTip": "E:\\Essam_AbdElnaby\\Design_Principles\\Single_Responsibility_Principle\\Program.cs",
+              "RelativeToolTip": "..\\Single_Responsibility_Principle\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T18:34:14.947Z",
               "EditorCaption": ""
             }
           ]
