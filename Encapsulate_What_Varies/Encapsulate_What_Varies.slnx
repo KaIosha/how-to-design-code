@@ -3,7 +3,9 @@
     <Project Path="../FavorCompositionOverInheritance/FavorCompositionOverInheritance_Before.csproj" />
     <Project Path="../FavorCompositionOverInheritance/FavorCompositionOverInhertance_After/FavorCompositionOverInhertance_After.csproj" />
   </Folder>
+  <Project Path="../Liskov_substitution_principle/Liskov_substitution_principle.csproj" Id="39ed5aa2-8c99-4f3a-bbb0-5557f95c75eb" />
   <Project Path="../Loose_Vs._Tight Coupling/Loose_Vs._Tight Coupling.csproj" Id="36675fc5-a581-43f8-8bf0-4f104e947099" />
+  <Project Path="../Open_Closed_Principle/Open_Closed_Principle.csproj" Id="93c61fb3-2354-4a05-ba64-b9bb1e9ea16c" />
   <Project Path="../Single_Responsibility_Principle/Single_Responsibility_Principle.csproj" Id="0f27f5a1-3fb6-4ab4-8f09-0c87b732e89c" />
   <Project Path="Encapsulate_What_Varies/Encapsulate_What_Varies.csproj" />
 </Solution>

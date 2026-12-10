@@ -1,0 +1,16 @@
+E:\Essam_AbdElnaby\Design_Principles\Open_Closed_Principle\obj\Debug\net10.0\Open_Closed_Principle.GeneratedMSBuildEditorConfig.editorconfig
+E:\Essam_AbdElnaby\Design_Principles\Open_Closed_Principle\obj\Debug\net10.0\Open_Closed_Principle.AssemblyInfoInputs.cache
+E:\Essam_AbdElnaby\Design_Principles\Open_Closed_Principle\obj\Debug\net10.0\Open_Closed_Principle.AssemblyInfo.cs
+E:\Essam_AbdElnaby\Design_Principles\Open_Closed_Principle\obj\Debug\net10.0\Open_Closed_Principle.csproj.CoreCompileInputs.cache
+E:\Essam_AbdElnaby\Design_Principles\Open_Closed_Principle\obj\Debug\net10.0\Open_Closed_Principle.sourcelink.json
+E:\Essam_AbdElnaby\Design_Principles\Open_Closed_Principle\bin\Debug\net10.0\Open_Closed_Principle.exe
+E:\Essam_AbdElnaby\Design_Principles\Open_Closed_Principle\bin\Debug\net10.0\Open_Closed_Principle.deps.json
+E:\Essam_AbdElnaby\Design_Principles\Open_Closed_Principle\bin\Debug\net10.0\Open_Closed_Principle.runtimeconfig.json
+E:\Essam_AbdElnaby\Design_Principles\Open_Closed_Principle\bin\Debug\net10.0\Open_Closed_Principle.dll
+E:\Essam_AbdElnaby\Design_Principles\Open_Closed_Principle\bin\Debug\net10.0\Open_Closed_Principle.pdb
+E:\Essam_AbdElnaby\Design_Principles\Open_Closed_Principle\obj\Debug\net10.0\Open_Closed_Principle.dll
+E:\Essam_AbdElnaby\Design_Principles\Open_Closed_Principle\obj\Debug\net10.0\refint\Open_Closed_Principle.dll
+E:\Essam_AbdElnaby\Design_Principles\Open_Closed_Principle\obj\Debug\net10.0\Open_Closed_Principle.pdb
+E:\Essam_AbdElnaby\Design_Principles\Open_Closed_Principle\obj\Debug\net10.0\Open_Closed_Principle.genruntimeconfig.cache
+E:\Essam_AbdElnaby\Design_Principles\Open_Closed_Principle\obj\Debug\net10.0\ref\Open_Closed_Principle.dll
+E:\Essam_AbdElnaby\Design_Principles\Open_Closed_Principle\obj\Debug\net10.0\Open_Clo.9F48AE48.Up2Date
